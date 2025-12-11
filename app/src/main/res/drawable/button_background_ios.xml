@@ -1,0 +1,8 @@
+<!-- res/drawable/button_background_ios.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Utilise la couleur primaire de votre thème -->
+    <solid android:color="?attr/colorPrimary" />
+    <corners android:radius="12dp" />
+</shape>
+        
